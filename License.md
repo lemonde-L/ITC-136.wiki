@@ -1,0 +1,3 @@
+The MIT license grant other users permissions to modify, distribute and use this github repo privately or commercially. However, they must include license and copyright notice upon use. The original provider of the repo is authorized to make any changes to this repo. However, the repo/software has no warranties, guarantees nor liability being assumed by the provider if anyone choose to use it.
+
+* License: https://github.com/lemonde-L/ITC-136/blob/add-license-1/LICENSE.txt
